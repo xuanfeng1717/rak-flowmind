@@ -15,7 +15,7 @@ import requests
 
 # Maas compatible-mode base; multimodal generation uses the same host, different path.
 HOST = "https://token-plan.cn-beijing.maas.aliyuncs.com"
-API_KEY = "sk-sp-H.XIEII.gE0v.MEQCIGFfgWkYnN422twkVm5Vpk03He3CZnehJdAEpTObXCuZAiA6NrsdFNPl1AfXxGihcQyi4ahv4KBAEDn2bDISI2nr5A"
+API_KEY = os.getenv("ALIYUN_API_KEY")  # 从环境变量读密钥，不会泄露
 MODEL = "wan2.7-image"
 ENDPOINT = f"{HOST}/api/v1/services/aigc/multimodal-generation/generation"
 
