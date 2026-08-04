@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# 参赛材料（大体积二进制，不入库）
+*.docx
+.~*.docx
+
+# 用户本地配置（由 agent 初始化对话生成，不入库）
+flowmind.config.toml
+
+# subagent-driven-development 脚手架（本地过程产物，不入库）
+.superpowers/
+
+# flowmind-test-skill 的运行产物（本地测试报告，不入库）
+.test-runs/
